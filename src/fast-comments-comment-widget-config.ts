@@ -284,6 +284,8 @@ export interface FastCommentsCommentWidgetConfig {
     experimentalWYSIWYG?: boolean,
     /** Switches to a WYSIWYG editor. **/
     enableWYSIWYG?: boolean,
+    /** Warn before the page unloads if a comment or edit has been typed but not submitted. **/
+    warnOnUnsavedComment?: boolean,
     /** Shows a resize handle in the bottom right. **/
     enableResizeHandle?: boolean,
     /** Clicking reply to a comment will re-use the root reply field. **/
