@@ -217,6 +217,8 @@ export interface FastCommentsCommentWidgetConfig {
     enableCommenterLinks?: boolean
     /** Whether to track and show comment viewed counts on each comment. */
     enableViewCounts?: boolean
+    /** Translate comments into the widget locale. 'auto' translates comments written in another language and offers "Show original". 'manual' adds a Translate action to each comment. (Customizable via the UI.) */
+    commentTranslation?: 'off' | 'auto' | 'manual'
     /** The default sort direction. 'MR'|null = Most Relevant, 'NF' = Newest First, 'OF' = Oldest First */
     defaultSortDirection?: null | 'MR' | 'NF' | 'OF'
     /** Change the comment input field to be a single line input instead of a textarea. */
