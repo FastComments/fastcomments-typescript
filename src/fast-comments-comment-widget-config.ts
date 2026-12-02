@@ -304,6 +304,10 @@ export interface FastCommentsCommentWidgetConfig {
     ssoTenantId?: string
     /** Jump/scroll to a given comment by id. **/
     jumpToId?: string
+    /** Used with jumpToId. Opens and focuses the reply box of that comment on load. **/
+    openReply?: boolean
+    /** Offset in pixels when scrolling to a specific comment. Useful for fixed headers. **/
+    scrollOffset?: number
     /** Custom API host. You probably want to use "region" instead. **/
     apiHost?: string
     /** Custom WS host. You probably want to use "region" instead. **/

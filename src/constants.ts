@@ -1,4 +1,5 @@
 export enum FastCommentsLocale {
+    ar = 'ar',
     bg_bg = 'bg_bg',
     zh_cn = 'zh_cn',
     zh_tw = 'zh_tw',
